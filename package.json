@@ -1,0 +1,16 @@
+{
+  "name": "carepay-web-plugin-api",
+  "version": "1.0.0",
+  "description": "Wrapper API for the CarePay no-cost EMI web plugin: takes customer details from a partner and returns an SSO URL.",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
